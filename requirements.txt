@@ -1,0 +1,22 @@
+# Used Car Price Prediction — TripleTen MBA Sprint 13
+# Recommended: Python 3.12 in a Conda environment.
+# Install: python -m pip install -r requirements.txt
+
+# Data analysis
+numpy>=1.26,<3
+pandas>=2.1,<3
+
+# Machine learning, evaluation, and training-only resampling
+scikit-learn>=1.4,<2
+
+# Visualization
+matplotlib>=3.8,<4
+seaborn
+
+# Gradient Boosting
+lightgbm
+catboost
+xgboost
+
+# Notebook kernel for Anaconda / VS Code
+ipykernel>=6.29,<8
