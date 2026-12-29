@@ -16,7 +16,7 @@
                 "file": "reports/canvas/01_EDA.canvas",
                 "viewState": {
                   "x": 0,
-                  "y": 0,
+                  "y": -113.81249618530273,
                   "zoom": 0
                 }
               },
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "reports/figures/price_distribution.png",
+                "file": "reports/canvas/01_EDA.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "reports/figures/price_distribution.png",
+                "file": "reports/canvas/01_EDA.canvas",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "reports/figures/price_distribution.png",
+                "file": "reports/canvas/01_EDA.canvas",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
