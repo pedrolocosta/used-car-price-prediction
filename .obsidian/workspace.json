@@ -11,17 +11,12 @@
             "id": "dffb34ce65f44717",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "image",
               "state": {
-                "file": "reports/canvas/01_EDA.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": -113.81249618530273,
-                  "zoom": 0
-                }
+                "file": "reports/figures/price_distribution.png"
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "01_EDA"
+              "icon": "lucide-image",
+              "title": "price_distribution"
             }
           }
         ]
@@ -86,7 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 227.10000610351562
   },
   "right": {
     "id": "f9b59090da15f449",
@@ -102,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "reports/canvas/01_EDA.canvas",
+                "file": "reports/figures/price_distribution.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +116,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "reports/canvas/01_EDA.canvas",
+                "file": "reports/figures/price_distribution.png",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -164,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "reports/canvas/01_EDA.canvas",
+                "file": "reports/figures/price_distribution.png",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -193,9 +188,10 @@
   },
   "active": "dffb34ce65f44717",
   "lastOpenFiles": [
-    "toolkit/visualization.py",
-    "reports/figures/price_distribution.png",
     "reports/canvas/01_EDA.canvas",
+    "reports/figures/price_distribution.png",
+    "toolkit/__pycache__/visualization.cpython-311.pyc",
+    "toolkit/visualization.py",
     "reports/findings",
     "reports/figures",
     "reports/canvas",

@@ -1,7 +1,7 @@
 {
 	"nodes":[
-		{"id":"872d95ef7b6ee87c","x":-560,"y":-400,"width":250,"height":60,"type":"text","text":"Target Assessment"},
-		{"id":"a8727c9479453795","x":-580,"y":-260,"width":637,"height":207,"type":"file","file":"reports/figures/price_distribution.png"}
+		{"id":"872d95ef7b6ee87c","type":"text","text":"Target Assessment","x":-560,"y":-400,"width":250,"height":60},
+		{"id":"a8727c9479453795","type":"file","file":"reports/figures/price_distribution.png","x":-580,"y":-260,"width":637,"height":207}
 	],
 	"edges":[
 		{"id":"27ce4b9321ef6297","fromNode":"872d95ef7b6ee87c","fromSide":"bottom","toNode":"a8727c9479453795","toSide":"top"}
