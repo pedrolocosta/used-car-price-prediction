@@ -196,17 +196,20 @@ def grouped_numerical_overview(
     numerical feature grouped by another feature.
     '''
 
-    overview = dataframe.groupby(group_feature)[numerical_feature].agg(
-        observations='size',
-        mean_price='mean',
-        median_price='median',
-        q1=lambda x: x.quantile(0.25),
-        q3=lambda x: x.quantile(0.75)
+    overview = dataframe.groupby(
+        group_feature,
+        dropna=False
+        )[numerical_feature].agg(
+            observations='size',
+            mean='mean',
+            median='median',
+            q1=lambda x: x.quantile(0.25),
+            q3=lambda x: x.quantile(0.75)
     )
     
     overview['observations_pct'] = (
         overview['observations'] / len(dataframe) * 100
-    ).round(4)
+    )
 
     overview['iqr'] = (
         overview['q3'] - overview['q1']
@@ -215,18 +218,12 @@ def grouped_numerical_overview(
     overview = overview[[
         'observations',
         'observations_pct',
-        'mean_price',
-        'median_price',
+        'mean',
+        'median',
         'q1',
         'q3',
         'iqr'
     ]]
-
-    overview.sort_values(
-        'median_price', 
-        ascending=False,
-        inplace=True
-    )
 
     return overview
 
