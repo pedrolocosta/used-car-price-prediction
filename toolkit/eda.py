@@ -185,3 +185,48 @@ def conditions_overview(
     }).rename_axis('condition')
 
     return overview
+
+def grouped_numerical_overview(
+        dataframe: pd.DataFrame,
+        group_feature: str,
+        numerical_feature: str
+) -> pd.DataFrame:
+    '''
+    Generate a descriptive statistical overview of a 
+    numerical feature grouped by another feature.
+    '''
+
+    overview = dataframe.groupby(group_feature)[numerical_feature].agg(
+        observations='size',
+        mean_price='mean',
+        median_price='median',
+        q1=lambda x: x.quantile(0.25),
+        q3=lambda x: x.quantile(0.75)
+    )
+    
+    overview['observations_pct'] = (
+        overview['observations'] / len(dataframe) * 100
+    ).round(4)
+
+    overview['iqr'] = (
+        overview['q3'] - overview['q1']
+    )
+
+    overview = overview[[
+        'observations',
+        'observations_pct',
+        'mean_price',
+        'median_price',
+        'q1',
+        'q3',
+        'iqr'
+    ]]
+
+    overview.sort_values(
+        'median_price', 
+        ascending=False,
+        inplace=True
+    )
+
+    return overview
+
