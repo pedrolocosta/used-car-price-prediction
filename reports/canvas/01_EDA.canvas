@@ -1,9 +1,8 @@
 {
 	"nodes":[
-		{"id":"872d95ef7b6ee87c","type":"text","text":"Target Assessment","x":-560,"y":-400,"width":250,"height":60},
-		{"id":"a8727c9479453795","type":"file","file":"reports/figures/price_distribution.png","x":-580,"y":-260,"width":637,"height":207}
+		{"id":"7850e281866d89f0","x":120,"y":-286,"width":294,"height":260,"type":"text","text":"**Observations — Price**\n\n- Positively skewed distribution.\n- Mean greater than median.\n- Median approximately €2,700.\n- Long right tail.\n- Presence of zero-price observations.\n- High-price statistical outliers."},
+		{"id":"a8727c9479453795","type":"file","file":"reports/figures/price_distribution.png","x":-680,"y":-286,"width":800,"height":260,"color":"6"},
+		{"id":"872d95ef7b6ee87c","type":"text","text":"Target Assessment","x":-240,"y":-360,"width":180,"height":60}
 	],
-	"edges":[
-		{"id":"27ce4b9321ef6297","fromNode":"872d95ef7b6ee87c","fromSide":"bottom","toNode":"a8727c9479453795","toSide":"top"}
-	]
+	"edges":[]
 }

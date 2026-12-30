@@ -11,12 +11,17 @@
             "id": "dffb34ce65f44717",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "canvas",
               "state": {
-                "file": "reports/figures/price_distribution.png"
+                "file": "reports/canvas/01_EDA.canvas",
+                "viewState": {
+                  "x": -120.15304880756207,
+                  "y": -8.067975646846492,
+                  "zoom": 0
+                }
               },
-              "icon": "lucide-image",
-              "title": "price_distribution"
+              "icon": "lucide-layout-dashboard",
+              "title": "01_EDA"
             }
           }
         ]
@@ -97,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "reports/figures/price_distribution.png",
+                "file": "reports/canvas/01_EDA.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "reports/figures/price_distribution.png",
+                "file": "reports/canvas/01_EDA.canvas",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -159,7 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "reports/figures/price_distribution.png",
+                "file": "reports/canvas/01_EDA.canvas",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,8 +193,8 @@
   },
   "active": "dffb34ce65f44717",
   "lastOpenFiles": [
-    "reports/canvas/01_EDA.canvas",
     "reports/figures/price_distribution.png",
+    "reports/canvas/01_EDA.canvas",
     "toolkit/__pycache__/visualization.cpython-311.pyc",
     "toolkit/visualization.py",
     "reports/findings",
