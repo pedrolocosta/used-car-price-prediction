@@ -15,9 +15,9 @@
               "state": {
                 "file": "reports/canvas/01_EDA.canvas",
                 "viewState": {
-                  "x": 162.07015999320308,
-                  "y": 279.7313449912824,
-                  "zoom": -0.8469912814299264
+                  "x": 430.9647126809606,
+                  "y": -89.38471748064259,
+                  "zoom": -1.2123766943613739
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -194,6 +194,7 @@
   },
   "active": "dffb34ce65f44717",
   "lastOpenFiles": [
+    "reports/figures/mileage_repair_price_analysis.png",
     "reports/figures/price_distribution.png",
     "reports/canvas/01_EDA.canvas",
     "toolkit/__pycache__/visualization.cpython-311.pyc",
