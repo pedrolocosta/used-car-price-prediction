@@ -15,9 +15,9 @@
               "state": {
                 "file": "reports/canvas/01_EDA.canvas",
                 "viewState": {
-                  "x": -120.15304880756207,
-                  "y": -8.067975646846492,
-                  "zoom": 0
+                  "x": 162.07015999320308,
+                  "y": 279.7313449912824,
+                  "zoom": -0.8469912814299264
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -86,7 +86,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 227.10000610351562
+    "width": 227.10000610351562,
+    "collapsed": true
   },
   "right": {
     "id": "f9b59090da15f449",
